@@ -1,0 +1,119 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "hatemoji_build",
+  "dataset_size": 1091830,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/HannahRoseKirk/HatemojiBuild@17509b6678c3206ce7bfa43107fdadf53f3d06f7/train.csv": {
+      "num_bytes": 692090,
+      "checksum": null
+    },
+    "hf://datasets/HannahRoseKirk/HatemojiBuild@17509b6678c3206ce7bfa43107fdadf53f3d06f7/validation.csv": {
+      "num_bytes": 83297,
+      "checksum": null
+    },
+    "hf://datasets/HannahRoseKirk/HatemojiBuild@17509b6678c3206ce7bfa43107fdadf53f3d06f7/test.csv": {
+      "num_bytes": 86451,
+      "checksum": null
+    }
+  },
+  "download_size": 861838,
+  "features": {
+    "entry_id": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "type": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "target": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "round.base": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "round.set": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "set": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "split": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "labels": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "matched_text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "matched_id": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "input_ids": {
+      "feature": {
+        "dtype": "int32",
+        "_type": "Value"
+      },
+      "_type": "Sequence"
+    },
+    "token_type_ids": {
+      "feature": {
+        "dtype": "int8",
+        "_type": "Value"
+      },
+      "_type": "Sequence"
+    },
+    "attention_mask": {
+      "feature": {
+        "dtype": "int8",
+        "_type": "Value"
+      },
+      "_type": "Sequence"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 1953668,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 876154,
+      "num_examples": 4728,
+      "dataset_name": "hatemoji_build"
+    },
+    "validation": {
+      "name": "validation",
+      "num_bytes": 106218,
+      "num_examples": 591,
+      "dataset_name": "hatemoji_build"
+    },
+    "test": {
+      "name": "test",
+      "num_bytes": 109458,
+      "num_examples": 593,
+      "dataset_name": "hatemoji_build"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "hatemoji_check",
+  "dataset_size": 510817,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/HannahRoseKirk/HatemojiCheck@58bafe5544a7b2eb3303c7d2ff3ea282a6446ba4/test.csv": {
+      "num_bytes": 349034,
+      "checksum": null
+    }
+  },
+  "download_size": 349034,
+  "features": {
+    "case_id": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "templ_id": {
+      "dtype": "float64",
+      "_type": "Value"
+    },
+    "test_group_id": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "text": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "target": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "functionality": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "set": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "labels": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "unrealistic_flags": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "included_in_test_suite": {
+      "dtype": "int64",
+      "_type": "Value"
+    },
+    "input_ids": {
+      "feature": {
+        "dtype": "int32",
+        "_type": "Value"
+      },
+      "_type": "Sequence"
+    },
+    "token_type_ids": {
+      "feature": {
+        "dtype": "int8",
+        "_type": "Value"
+      },
+      "_type": "Sequence"
+    },
+    "attention_mask": {
+      "feature": {
+        "dtype": "int8",
+        "_type": "Value"
+      },
+      "_type": "Sequence"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 859851,
+  "splits": {
+    "test": {
+      "name": "test",
+      "num_bytes": 510817,
+      "num_examples": 3930,
+      "dataset_name": "hatemoji_check"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
